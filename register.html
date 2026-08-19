@@ -1,0 +1,81 @@
+<html>
+<head>
+<title>Registration</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<style type= "text/css">
+	.tb{
+		backgound-color:grey;
+		border-radius:12px;
+	}
+	.in{
+		backgound-color:white;
+		border-radius:12px;
+	}
+	.bt{
+		
+		border-radius:12px;
+	}
+	.fd{
+		backgound-color:red;
+		width:275px;
+	}
+</style>
+</head>
+<body>
+<center>
+<fieldset class="fd">
+	<lengend><b>Registration...</b></lengend>
+	<table align="center" class="tb" width="300" border = "0" cellspacing = "0" cellpadding = "0">
+		<form action="register" method="post">
+		<tr>
+			<td>User Id</td>
+			<td><input type="text" name="userId" placeholder="Enter First Name" class="in"></td>
+		</tr>
+		
+		<tr>
+			<td>Phone</td>
+			<td><input type="text" name="cardno" placeholder="Enter your card number" class="in"></td>
+		</tr>
+		
+		<tr>
+			<td>Password</td>
+			<td><input type="password" name="pass" placeholder="Enter password" class="in"></td>
+		</tr>
+		
+		<tr>
+			<td>Re-Enter Password</td>
+			<td><input type="password" name="repass" placeholder="Enter password again" class="in"></td>
+		</tr>
+		
+		<tr>
+			<td>Address</td>
+			<td><textarea type="textarea" name="ta" rows= "2" cols="15" placeholder="Enter your Address" class="in"></textarea></td>
+		</tr>
+		
+		<tr>
+			<td>Gender</td>
+			<td><input type="radio" name="r1" value="Male" >Male</td>
+			<td><input type="radio" name="r1" value="Female" >Female</td>
+		</tr>
+		
+		<tr>
+			<td>Date Of Birth</td>
+			<td><input type="date" name="tt"></td>
+		</tr>
+		
+		<tr><td><input type="submit" class="bt" value="Submit"></td></tr>
+		<tr><td><input type="reset" class="bt" value="Reset"></td></tr>
+		<br>
+		<tr>
+			<a href="index.html">Already Register? Login Now.</a>
+		</tr>
+	</table>
+<br>
+</form>
+</fieldset>
+</center>
+</body>
+</html>
+		
+		
+		
